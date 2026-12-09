@@ -16,7 +16,7 @@ sass:
 # Personal info
 version: 2
 name: 강 한구
-title: 16년차 백엔드/데이터 개발자
+title: 17년차 백엔드/데이터 리드 개발자
 email_title: Email
 darkmode: false
 github_username: kgcrom
@@ -26,15 +26,15 @@ about_profile_image:
 about_content: |
   <!-- <a class="lang-switch" href="/en/" aria-label="Switch to English resume">EN</a> -->
 
-  검색/추천 도메인에서 출발해 백엔드, 데이터 엔지니어링, 인프라 운영까지 확장해 온 개발자입니다.
+  검색엔진 코어 개발로 시작해 데이터 파이프라인, ML 서빙 인프라, 커머스 정산 시스템까지 백엔드와 데이터 영역을 넓혀 온 개발자입니다.
 
-  16년 동안 서비스 문제를 기술로 해결해 왔고, 최근에는 제품 개발과 운영을 함께 보는 개발 리더 역할을 수행했습니다.
+  지금은 정산시스템 파트장으로 설계와 개발, 운영, 팀 리딩을 함께 맡고 있습니다.
 
   핵심 강점은 아래 3가지입니다.
 
-  - **문제 해결 중심 개발**: 비즈니스 이슈를 기능/데이터/운영 관점으로 분해해 빠르게 해결
-  - **백엔드 + 데이터 융합**: 검색/분석/피처 엔지니어링을 제품 가치와 연결
-  - **운영 가능성까지 고려한 설계**: 개발 완료가 아니라 안정적인 운영까지 포함한 전달
+  - **0에서 운영까지**: 지표 시스템, 검색엔진 도입처럼 없던 시스템을 직접 설계하고 안정적으로 운영할 수 있는 상태로 만들어 이관
+  - **백엔드 + 데이터 융합**: 이벤트 파이프라인, 배치, 실시간 집계를 서비스 기능과 연결
+  - **결과를 데이터로 검증**: 불변식 기반 자동 검증, A/B 실험처럼 결과가 맞는지를 기계적으로 판정하는 체계 설계
 
 content:
   - title: 경력
@@ -42,60 +42,89 @@ content:
     content:
       - layout: left
         title: 카카오스타일
-        sub_title: 정산 백엔드 파트리더
+        sub_title: 정산시스템 파트장
         caption: 2023년 4월 - 현재
         description: |
-          - 준 실시간 정산 데이터 파이프라인 설계 및 구축으로 정산 처리 속도 및 데이터 정합성 개선
-          - 세금계산서 SAP 연동 자동 발행 시스템 개발로 수작업 제거 및 발행 프로세스 자동화
-          - 수량환불, 빠른 교환 등 다양한 사업 요구사항에 대응하는 정산 기능 설계 및 개발
+          - **거래원장**: 주문과 결제 Kafka 이벤트로 상품, PG 거래원장을 설계하고 구축해 정산과 대사의 기준 데이터 마련
+          - **세금계산서 SAP 연동**: 신규 정산 플랫폼으로 정발행과 역발행을 자동화하고 월 1.5만 건 이상 발행 운영
+          - **정산 기능 확장**: 조정액, 수량환불, 1P 배송완료 지급대행 등 신규 정산 유형을 설계하고 오픈
+          - **부가세 경정청구, 매출장표**: 매출에누리 안분 원장으로 1년치 재생성, 회계 대사 일치 후 일별 자동화
 
       - layout: left
         title: 그로잉랩
         sub_title: 개발 리더
         caption: 2022년 5월 - 2023년 2월
         description: |
-          - 프론트엔드, 백엔드, 인프라, 데이터 등 사업에 필요한 기능 개발 및 운영 총괄
-          - 개발 우선순위 정리와 실행을 통해 서비스 런칭/운영 속도 개선
+          - 기업 분석 서비스 '버틀러'의 프론트엔드, 백엔드, 인프라, 데이터 전 영역 총괄
+          - **DART 전자공시 수집 파이프라인**: 다양한 공시 유형 수집기를 구현하고, XBRL 재무제표의 계정 구조를 분석해 관계형 DB로 정규화 적재
+          - 기업 IR, 부문/지역별 실적 지표를 수집하고 정제해 조회와 시각화 기능으로 제공
+          - Node.js ETL 서버를 NestJS로 재설계하고 이관해 유지보수성과 처리 안정성 개선
 
       - layout: left
         title: 카카오 모빌리티
         sub_title: "데이터 엔지니어 & 백엔드 개발자"
         caption: 2018년 5월 - 2022년 5월
         description: |
-          - 택시 백엔드 개발
-          - 데이터 엔지니어링 및 피처 엔지니어링
-          - 개발/운영에 필요한 인프라 운영
+          - **ML-Gateway**: ML 모델과 서비스를 잇는 서빙 게이트웨이를 Kotlin으로 전환하고, 피처의 배치/실시간 생성과 모니터링 구축
+          - **A/B 테스트 플랫폼**: 설정 API, 로그 수집, Flink 실시간 집계, Elasticsearch 적재로 기능 성과를 정량 검증하는 기반 마련
+          - **ETL 재설계**: 흩어진 Cron/Python ETL을 Spark + Airflow로 재구성하고, YAML 정의만으로 DAG를 생성하는 프레임워크 개발
+          - **데이터 인프라**: Kafka, Flink, Elasticsearch 운영, K8s 기반 Logstash 전사 로그 수집
+          - **택시 백엔드**: 예약/모범/펫 택시 배차와 결제 연동, 예상 요금 정확도 개선
 
       - layout: left
         title: 토스랩
         sub_title: "백엔드 개발자 & 데이터 엔지니어"
         caption: 2015년 4월 - 2017년 11월
         description: |
-          - 잔디 서비스 백엔드 개발
-          - 데이터 엔지니어링
+          - **데이터 분석, 지표 시스템 0→1**: 이벤트 스키마 설계부터 로그 수집(Kafka, S3), EMR 집계, 시각화 어드민까지 단독 구축
+          - **메시지 검색엔진 도입 주도**: MongoDB 정규식 검색의 지연과 부하를 진단해 Solr로 전환하고, 스키마 설계와 색인기, 클러스터 운영 후 팀에 이관
+          - **서비스 백엔드**: Redis 자료구조 개선으로 푸시 발송 안정화, 예약 알림, 보안 감사용 다운로드 트래킹
 
       - layout: left
         title: 스프링웍스
-        sub_title: 백엔드 개발자
+        sub_title: 기술 리더
         caption: 2013년 10월 - 2014년 11월
         description: |
-          - Adobe CQ를 활용한 기업 사이트 개발
+          - Adobe CQ(AEM) 기반 아모레퍼시픽 기업사이트, CMS 구축, 요구사항 정의부터 개발까지 5명 팀의 기술 리더 수행
 
       - layout: left
         title: 인터파크
-        sub_title: 백엔드 개발자
+        sub_title: 검색 백엔드 개발자
         caption: 2011년 7월 - 2013년 9월
         description: |
-          - 쇼핑/도서 검색엔진 개발
-          - 쇼핑 고도화 기능(카운터, 행동 분석) 개발
+          - Solr 기반 쇼핑과 도서 통합 검색 운영과 개발, 자회사(비즈마켓 B2B, 코디닷컴) 검색으로 확장
+          - MongoDB 전체/증분 색인 파이프라인과 검색 운영 어드민(금칙어, 유사어, 가중치) 개발
+          - 검색 키워드, 조회수 카운팅 시스템 구축 (Redis 집계 + MongoDB dual write)
+          - 페이지 뷰 기반 사용자 행동 분석 API(최대 5 depth drill-down) 개발
 
       - layout: left
         title: 날리지 큐브
-        sub_title: 백엔드 개발자
+        sub_title: 검색엔진 개발자
         caption: 2009년 3월 - 2011년 6월
         description: |
-          - IP 기반 위치 추적 시스템 관리
-          - KMS 검색엔진 개발
+          - C 기반 사내 검색엔진(KMS)에 JDBC RDB 색인기 추가, 결과 포맷(XML/JSON), 쿼리 문법 확장
+          - 자체 검색엔진을 KT Biz 시맨틱 검색에 적용하는 SI 수행
+          - IP 위치 추정 시스템(Near) 운영 및 지역광고 API 서버 개발
+
+  - title: 프로젝트
+    layout: list
+    content:
+      - layout: left
+        title: 부가세 2차 경정청구, 매출장표
+        sub_title: 카카오스타일
+        caption: 2025년 10월 - 2026년 5월
+        quote: 2025년 1년치 매출장표를 재생성해 회계 대사를 일치시키고 일별 자동 생성으로 전환
+        description: |
+          - 주문 버전(v1, v2, v3)별 쿠폰, 포인트, 마일리지, 배송비를 아이템 단위로 안분하는 증분 원장과 배치 설계
+          - 결제팀 포인트, 마일리지 API와 주문 API를 연동하고 호출 건수 제한에 맞춰 페이징 처리
+          - 역분개 0-합, 배송완료 VAT, 금액 합계 검증을 배치에 넣고 재무팀과 9차 QA로 누락 케이스 보정
+          - 2차 경정청구와 매출원장을 매출장표로 통합하고 일별 생성과 검증 배치로 전환
+
+          `Kotlin` `Spring Batch` `MySQL` `Jenkins` `Databricks`
+
+      - layout: top-middle
+        description: |
+          *다른 프로젝트도 이어서 추가할 예정입니다.*
 
   - title: 기술 스택
     layout: text
@@ -109,23 +138,31 @@ content:
 
       <br>
 
-      - **Backend**: Spring, Express 기반 서비스 개발
-      - **Data Engineering**: Kafka, Spark, Hudi, Airflow / 로그·이벤트 파이프라인, 분석용 데이터 모델링, 피처 엔지니어링
-      - **Infra/Operations**: AWS, Cloudflare(개인 프로젝트) / 서비스 운영 자동화, 장애 대응, 운영 지표 기반 개선
-      - **Search/Recommendation**: Solr, ElasticSearch / 검색엔진·행동 분석 기능 개발 경험
+      - **Backend**: Spring Boot, Spring Batch, NestJS, Express / MySQL, PostgreSQL, MongoDB, Redis
+      - **Data Engineering**: Kafka, Spark, Flink, Airflow, Hudi, EMR / 이벤트 파이프라인, 배치, 실시간 집계, 피처 엔지니어링
+      - **Infra/Operations**: AWS, Kubernetes, Datadog, Cloudflare(개인 프로젝트) / 운영 자동화, 장애 대응, 운영 지표 기반 개선
+      - **Search**: Solr, Elasticsearch / 색인 파이프라인, 검색 운영 어드민, 행동 분석
 
   - title: 학력
     layout: list
     content:
       - layout: top-middle
+        title: 서강대학교
+        sub_title: 정보처리학과 데이터마이닝 전공 (석사, 야간)
+        caption: 2011년 3월 - 2013년 8월
+
+      - layout: top-middle
         title: 상명대학교
         sub_title: 디지털미디어학부 디지털미디어 전공 (학사)
         caption: 2003년 3월 - 2009년 2월
 
+  - title: 자격
+    layout: list
+    content:
       - layout: top-middle
-        title: 서강대학교
-        sub_title: 정보처리학과 데이터마이닝 전공 (석사, 야간)
-        caption: 2011년 3월 - 2013년 8월
+        title: 기업회계 2급
+        sub_title: 한국세무사회
+        caption: 2024년 10월
 
   - title: 참고
     layout: text
