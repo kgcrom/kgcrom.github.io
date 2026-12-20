@@ -16,8 +16,8 @@ GitHub Pages를 통해 자동 배포됩니다.
 ├── index.md             # 메인 페이지 (한국어)
 ├── en/index.md          # 영문 페이지
 ├── assets/main.scss     # 스타일 커스터마이징
-├── Gemfile              # Ruby 의존성 (github-pages)
-└── tests/               # 사이트 구조 검증 테스트
+├── _includes/           # 테마 include 덮어쓰기 (섹션 바로가기, 바닥글)
+└── Gemfile              # Ruby 의존성 (github-pages)
 ```
 
 ## 로컬 개발

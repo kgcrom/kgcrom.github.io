@@ -16,7 +16,7 @@ sass:
 # Personal info
 version: 2
 name: 강 한구
-title: 17년차 백엔드/데이터 리드 개발자
+title: 백엔드/데이터 엔지니어, 금융 데이터와 검색
 email_title: Email
 darkmode: false
 github_username: kgcrom
@@ -28,7 +28,9 @@ about_content: |
 
   검색엔진 코어 개발로 시작해 데이터 파이프라인, ML 서빙 인프라, 커머스 정산 시스템까지 백엔드와 데이터 영역을 넓혀 온 개발자입니다.
 
-  지금은 정산시스템 파트장으로 설계와 개발, 운영, 팀 리딩을 함께 맡고 있습니다.
+  지금은 카카오스타일에서 정산 시스템을 직접 설계하고 개발, 운영합니다. 파트장을 겸하지만 일의 중심은 코드이며, 2026년에 올린 PR이 615건입니다.
+
+  회사 밖에서는 한국 주식 리서치 툴킷 cluefin과 재무제표 읽기 도구 finrail을 만들고 있습니다.
 
   핵심 강점은 아래 3가지입니다.
 
@@ -42,13 +44,14 @@ content:
     content:
       - layout: left
         title: 카카오스타일
-        sub_title: 정산시스템 파트장
+        sub_title: 정산시스템 백엔드 파트장
         caption: 2023년 4월 - 현재
         description: |
           - **거래원장**: 주문과 결제 Kafka 이벤트로 상품, PG 거래원장을 설계하고 구축해 정산과 대사의 기준 데이터 마련
           - **세금계산서 SAP 연동**: 신규 정산 플랫폼으로 정발행과 역발행을 자동화하고 월 1.5만 건 이상 발행 운영
           - **정산 기능 확장**: 조정액, 수량환불, 1P 배송완료 지급대행 등 신규 정산 유형을 설계하고 오픈
-          - **부가세 경정청구, 매출장표**: 매출에누리 안분 원장으로 1년치 재생성, 회계 대사 일치 후 일별 자동화
+          - **부가세 경정청구, 매출장표**: 매출에누리 안분 원장으로 1년 치 재생성, 회계 대사 일치 후 일별 자동화
+          - **AI 도구 활용**: Claude Code, GitHub Copilot을 계획 수립, 구현, 코드 리뷰에 쓰고 팀과 타 팀 개발자에게 활용법 공유. Loki, Datadog, 운영 DB를 조회해 이상 징후와 성능 개선 지점을 찾는 읽기 전용 운영 모니터링 agent를 정산 레포 3곳에 적용
 
       - layout: left
         title: 그로잉랩
@@ -61,14 +64,14 @@ content:
           - Node.js ETL 서버를 NestJS로 재설계하고 이관해 유지보수성과 처리 안정성 개선
 
       - layout: left
-        title: 카카오 모빌리티
+        title: 카카오모빌리티
         sub_title: "데이터 엔지니어 & 백엔드 개발자"
         caption: 2018년 5월 - 2022년 5월
         description: |
           - **ML-Gateway**: ML 모델과 서비스를 잇는 서빙 게이트웨이를 Kotlin으로 전환하고, 피처의 배치/실시간 생성과 모니터링 구축
           - **A/B 테스트 플랫폼**: 설정 API, 로그 수집, Flink 실시간 집계, Elasticsearch 적재로 기능 성과를 정량 검증하는 기반 마련
           - **ETL 재설계**: 흩어진 Cron/Python ETL을 Spark + Airflow로 재구성하고, YAML 정의만으로 DAG를 생성하는 프레임워크 개발
-          - **데이터 인프라**: Kafka, Flink, Elasticsearch 운영, K8s 기반 Logstash 전사 로그 수집
+          - **데이터 인프라**: Kafka, Flink, Elasticsearch 운영, Kubernetes 기반 Logstash 전사 로그 수집
           - **택시 백엔드**: 예약/모범/펫 택시 배차와 결제 연동, 예상 요금 정확도 개선
 
       - layout: left
@@ -76,7 +79,7 @@ content:
         sub_title: "백엔드 개발자 & 데이터 엔지니어"
         caption: 2015년 4월 - 2017년 11월
         description: |
-          - **데이터 분석, 지표 시스템 0→1**: 이벤트 스키마 설계부터 로그 수집(Kafka, S3), EMR 집계, 시각화 어드민까지 단독 구축
+          - **데이터 분석, 지표 시스템**: 이벤트 스키마 설계부터 로그 수집(Kafka, S3), EMR 집계, 시각화 어드민까지 단독 구축
           - **메시지 검색엔진 도입 주도**: MongoDB 정규식 검색의 지연과 부하를 진단해 Solr로 전환하고, 스키마 설계와 색인기, 클러스터 운영 후 팀에 이관
           - **서비스 백엔드**: Redis 자료구조 개선으로 푸시 발송 안정화, 예약 알림, 보안 감사용 다운로드 트래킹
 
@@ -85,7 +88,7 @@ content:
         sub_title: 기술 리더
         caption: 2013년 10월 - 2014년 11월
         description: |
-          - Adobe CQ(AEM) 기반 아모레퍼시픽 기업사이트, CMS 구축, 요구사항 정의부터 개발까지 5명 팀의 기술 리더 수행
+          - Adobe CQ(AEM) 기반 아모레퍼시픽 기업 사이트, CMS 구축, 요구사항 정의부터 개발까지 5명 팀의 기술 리더 수행
 
       - layout: left
         title: 인터파크
@@ -94,37 +97,236 @@ content:
         description: |
           - Solr 기반 쇼핑과 도서 통합 검색 운영과 개발, 자회사(비즈마켓 B2B, 코디닷컴) 검색으로 확장
           - MongoDB 전체/증분 색인 파이프라인과 검색 운영 어드민(금칙어, 유사어, 가중치) 개발
-          - 검색 키워드, 조회수 카운팅 시스템 구축 (Redis 집계 + MongoDB dual write)
+          - 검색 키워드, 조회수 카운팅 시스템 구축(Redis 집계 + MongoDB dual write)
           - 페이지 뷰 기반 사용자 행동 분석 API(최대 5 depth drill-down) 개발
 
       - layout: left
-        title: 날리지 큐브
+        title: 날리지큐브
         sub_title: 검색엔진 개발자
         caption: 2009년 3월 - 2011년 6월
         description: |
-          - C 기반 사내 검색엔진(KMS)에 JDBC RDB 색인기 추가, 결과 포맷(XML/JSON), 쿼리 문법 확장
+          - C 기반 자체 검색엔진(KMS)에 JDBC RDB 색인기 추가, 결과 포맷(XML/JSON), 쿼리 문법 확장
           - 자체 검색엔진을 KT Biz 시맨틱 검색에 적용하는 SI 수행
           - IP 위치 추정 시스템(Near) 운영 및 지역광고 API 서버 개발
 
   - title: 프로젝트
     layout: list
     content:
+      - layout: top-middle
+        description: |
+          카카오스타일
+          {: .project-company}
+
       - layout: left
         title: 부가세 2차 경정청구, 매출장표
-        sub_title: 카카오스타일
-        caption: 2025년 10월 - 2026년 5월
-        quote: 2025년 1년치 매출장표를 재생성해 회계 대사를 일치시키고 일별 자동 생성으로 전환
+        caption: 2025.10 - 2026.05
         description: |
-          - 주문 버전(v1, v2, v3)별 쿠폰, 포인트, 마일리지, 배송비를 아이템 단위로 안분하는 증분 원장과 배치 설계
-          - 결제팀 포인트, 마일리지 API와 주문 API를 연동하고 호출 건수 제한에 맞춰 페이징 처리
-          - 역분개 0-합, 배송완료 VAT, 금액 합계 검증을 배치에 넣고 재무팀과 9차 QA로 누락 케이스 보정
-          - 2차 경정청구와 매출원장을 매출장표로 통합하고 일별 생성과 검증 배치로 전환
+          - **역할**: 증분 원장과 검증 배치 설계, 개발, 재무팀 QA 대응
+          - **환경**: `Kotlin` `Spring Batch` `MySQL` `Jenkins` `Databricks`
+          - **소개**: 주문 버전 3개와 쿠폰, 포인트, 마일리지, 배송비가 얽혀 회계와 어긋난 1년 치 매출을 아이템 단위로 다시 만들어 대사를 맞추고, 매일 자동으로 생성, 검증되게 바꿨습니다.
 
-          `Kotlin` `Spring Batch` `MySQL` `Jenkins` `Databricks`
+      - layout: left
+        title: 세금계산서 SAP 연동
+        caption: 2024.03 - 2024.07
+        description: |
+          - **역할**: 신규 서비스 settlement-platform 구성, SAP 연동 개발, 정발행과 역발행 월별 운영
+          - **환경**: `Kotlin` `SAP JCo` `GraphQL` `MySQL` `ArgoCD` `AWS Batch`
+          - **소개**: 월 1.5만 건의 세금계산서를 SAP를 거쳐 국세청까지 자동 발행하는 서비스를 새로 만들어, 첫 달 11,744건 중 실패 2건으로 오픈했습니다.
+
+      - layout: left
+        title: 거래원장 구축
+        caption: 2023.08 - 2024.04
+        description: |
+          - **역할**: 원장 스키마 설계, Kafka 컨슈머와 backfill 배치 개발, 정산팀 대사 기반 보정
+          - **환경**: `Kotlin` `Spring Batch` `Kafka` `MySQL` `Jenkins` `EKS`
+          - **소개**: 주문, 결제, 할인, 수수료가 도메인 DB마다 흩어져 있던 정산 데이터를 Kafka 이벤트로 모아, 정산과 대사가 같은 기준 데이터를 보게 만들었습니다.
 
       - layout: top-middle
         description: |
-          *다른 프로젝트도 이어서 추가할 예정입니다.*
+          그로잉랩
+          {: .project-company}
+
+      - layout: left
+        title: 버틀러 서비스 개발, 운영
+        caption: 2022.05 - 2023.02
+        description: |
+          - **역할**: 기업 IR, 부문/지역 실적 기능 프론트엔드와 백엔드 개발, DART 공시 수집과 XBRL 분석, NestJS 이관, AWS 배포와 운영
+          - **환경**: `TypeScript` `Python` `NestJS` `Next.js` `React` `MySQL` `Redis` `AWS`
+          - **소개**: DART 공시와 XBRL 재무제표를 수집, 정규화해 기업의 IR과 부문, 지역별 실적을 한 화면에서 보는 기업 분석 서비스를 만들고 운영했습니다.
+
+      - layout: top-middle
+        description: |
+          카카오모빌리티
+          {: .project-company}
+
+      - layout: left
+        title: 택시 서비스 백엔드
+        caption: 2020.04 - 2022.05
+        description: |
+          - **역할**: 모범, 예약(벤티, 블랙, 펫) 상품의 승객 백엔드(조회, 배차, 결제 연동, 어드민), 이용 기록 API 개선, 예상 요금 고도화
+          - **환경**: `Java` `Spring Boot` `MySQL` `Redis` `Elasticsearch` `Kubernetes`
+          - **소개**: 카카오 T 택시의 새 상품을 승객 백엔드로 열고, 예상 요금 정확도를 A/B로 검증하며, 트래픽이 몰릴 때 느려지던 응답을 APM으로 찾아 고쳤습니다.
+
+      - layout: left
+        title: ML-Gateway
+        caption: 2019.09 - 2020.03
+        description: |
+          - **역할**: Java에서 Kotlin으로 전환, 고도화, 피처 배치/실시간 생성과 모니터링 구축
+          - **환경**: `Kotlin` `Spring Boot` `Flink` `MongoDB` `Redis` `Kubernetes`
+          - **소개**: 택시 서징, 호출 전 택시 노출 같은 ML 모델을 서비스가 호출할 수 있게 잇는 게이트웨이와, 모델에 들어갈 피처를 배치와 실시간으로 만드는 체계를 구축했습니다.
+
+      - layout: left
+        title: A/B 테스트 시스템
+        caption: 2019.02 - 2019.04
+        description: |
+          - **역할**: 실험 설정 조회 API, A/B 로그 수집 서버, Flink 실시간 집계 개발, 스키마와 시스템 공동 설계
+          - **환경**: `Go` `Scala` `Flink` `Kafka` `Elasticsearch` `Logstash`
+          - **소개**: 카카오 T 앱의 기능 실험을 설정 API부터 로그 수집, 실시간 집계까지 한 흐름으로 만들어 기능 성과를 바로 볼 수 있게 했습니다.
+
+      - layout: left
+        title: 데이터 인프라 운영
+        caption: 2018.08 - 2020.03
+        description: |
+          - **역할**: Kafka, Flink, Elasticsearch 설치와 운영, Kubernetes 기반 Logstash 전사 로그 수집, Ansible로 Kafka 관리, Druid + Superset POC
+          - **환경**: `Kubernetes` `Kafka` `Flink` `Elasticsearch` `Logstash` `Ansible`
+          - **소개**: ETL, A/B 테스트, ML 피처가 함께 쓰는 데이터 인프라를 운영하고, ConfigMap만 고치면 로그 수집기가 생기는 구조로 전사 백엔드 로그를 모았습니다.
+
+      - layout: left
+        title: ETL 개선
+        caption: 2018.08 - 2018.11
+        description: |
+          - **역할**: 기존 ETL 스키마와 제약조건 분석, 문서화, Spark job 개발, Airflow 구성과 운영, YAML 기반 DAG 생성 프레임워크 개발
+          - **환경**: `Python` `Spark` `Airflow` `YARN`
+          - **소개**: 수십 개의 cron job과 Python 스크립트로 흩어져 있던 ETL을 Spark + Airflow로 옮기고, YAML 정의만으로 새 ETL을 만들 수 있게 했습니다.
+
+      - layout: top-middle
+        description: |
+          토스랩
+          {: .project-company}
+
+      - layout: left
+        title: 잔디 푸시, 알림 백엔드
+        caption: 2017.03 - 2017.11
+        description: |
+          - **역할**: Redis 기반 푸시 발송 안정화(KEYS에서 List로), 예약 알림 푸시 백엔드, 보안 감사용 파일 다운로드 트래킹
+          - **환경**: `Node.js` `MongoDB` `Redis` `AWS`
+          - **소개**: 협업 메신저 잔디에서 불안정하던 푸시 발송을 Redis 자료구조를 바꿔 안정화하고, 예약 알림과 보안 감사 기능을 만들었습니다.
+
+      - layout: left
+        title: 잔디 검색엔진 도입
+        caption: 2016.05 - 2016.07
+        description: |
+          - **역할**: 기술 선정, Solr 스키마 설계와 MongoDB 색인기, 클러스터/샤딩 구성과 모니터링, 전체/증분 색인 스케줄러
+          - **환경**: `Node.js` `Java` `Solr` `MongoDB` `AWS`
+          - **소개**: 데이터가 늘수록 느려지고 DB 부하를 키우던 MongoDB 정규식 메시지 검색을 Solr로 바꾸고, 안정화한 뒤 백엔드 팀에 넘겼습니다.
+
+      - layout: left
+        title: 사내 데이터 분석 시스템
+        caption: 2015.08 - 2017.02
+        description: |
+          - **역할**: 사용자 행동 수집 스키마와 시스템 설계, 웹/앱 로그 수집, EMR(Pig) 적재와 집계, 시각화 어드민 개발
+          - **환경**: `Node.js` `Java` `Kafka` `EMR` `PostgreSQL` `Angular`
+          - **소개**: 데이터로 사업 지표를 판단하기 위해 잔디 사용자 행동 로그 수집부터 집계, 지표 어드민까지 혼자 처음부터 만들었습니다.
+
+      - layout: left
+        title: 잔디 파일 연동, 스티커 기능
+        caption: 2015.04 - 2015.07
+        description: |
+          - **역할**: Google Drive, Dropbox 연동 파일 업로드 개발, 채팅 스티커 스키마 설계와 개발
+          - **환경**: `Node.js` `MongoDB` `AWS`
+          - **소개**: 협업 메신저 잔디에 외부 클라우드 파일 업로드와 채팅 스티커 기능을 붙였습니다.
+
+      - layout: top-middle
+        description: |
+          스프링웍스
+          {: .project-company}
+
+      - layout: left
+        title: 아모레퍼시픽 기업 사이트
+        caption: 2013.10 - 2014.04
+        description: |
+          - **역할**: 5명 팀의 기술 리더, 기업 사이트와 CMS 개발, 공통 OSGi 모듈(DB 조회, 관리자 기능) 개발
+          - **환경**: `Java` `Adobe CQ` `Oracle`
+          - **소개**: Adobe CQ(AEM)로 아모레퍼시픽 기업 사이트와 콘텐츠 관리 시스템을 요구사항 정의부터 구축했습니다.
+
+      - layout: top-middle
+        description: |
+          인터파크
+          {: .project-company}
+
+      - layout: left
+        title: 프레즌 투미
+        caption: 2013.01 - 2013.06
+        description: |
+          - **역할**: 서비스 안에서 현금처럼 쓰는 투미머니 API 개발
+          - **환경**: `Java` `Spring` `Oracle`
+          - **소개**: 인터파크 상품을 선물처럼 주고받는 커머스에서 돈처럼 쓰이는 투미머니 API를 만들었습니다.
+
+      - layout: left
+        title: 상품 검색/조회 카운터
+        caption: 2012.11 - 2012.12
+        description: |
+          - **역할**: Redis로 키워드 검색과 상품 조회 카운팅, Ruby API, MongoDB dual write
+          - **환경**: `Ruby` `Redis` `MongoDB`
+          - **소개**: 검색 키워드와 상품 조회수를 Redis로 세고, Redis 장애에 대비해 MongoDB에도 함께 쓰는 카운팅 API를 만들었습니다.
+
+      - layout: left
+        title: 사용자 행동 분석 시스템
+        caption: 2012.08 - 2012.11
+        description: |
+          - **역할**: 페이지 뷰 이력 Solr 색인, 페이지별 drill-down 조회 API(최대 5 depth) 개발
+          - **환경**: `Java` `Groovy` `Solr` `MongoDB`
+          - **소개**: 사용자의 페이지 이동 이력을 검색엔진에 색인해, 마케팅에서 최대 5단계까지 이동 경로를 파고들 수 있게 했습니다.
+
+      - layout: left
+        title: 쇼핑, 도서 검색 시스템
+        caption: 2011.10 - 2012.08
+        description: |
+          - **역할**: MongoDB 상품 색인, 전체/증분 색인 스케줄러, 검색 관리 페이지, 자회사(비즈마켓, 코디닷컴) 검색과 관련 기사 기능 개발
+          - **환경**: `Java` `Groovy` `Solr` `MongoDB`
+          - **소개**: Solr 기반 인터파크 쇼핑, 도서 검색을 운영하고 같은 엔진을 B2B와 패션 자회사 검색으로 넓혔습니다.
+
+      - layout: top-middle
+        description: |
+          날리지큐브
+          {: .project-company}
+
+      - layout: left
+        title: Near 시스템 운영
+        caption: 2010.01 - 2011.06
+        description: |
+          - **역할**: 반기별 위치 정보 갱신, 추정 지역 오류 원인 분석과 수정, 파란닷컴 지역광고 API 서버 개발
+          - **환경**: `C` `Shell`
+          - **소개**: ISP 정보와 라우터 특성으로 IP의 위치를 추정하는 시스템을 운영하고, 그 위치로 지역광고를 내보내는 API를 만들었습니다.
+
+      - layout: left
+        title: KMS 검색엔진 개발
+        caption: 2009.05 - 2010.01
+        description: |
+          - **역할**: RDB 색인기 추가, 결과 포맷(XML/JSON)과 쿼리 문법 확장, KT Biz 시맨틱 검색 적용 SI
+          - **환경**: `C` `Java` `Shell` `MySQL` `Oracle`
+          - **소개**: C로 만든 자체 검색엔진에 RDB 색인과 JSON 결과를 더해 KT Biz 시맨틱 검색에 적용했습니다.
+
+
+  - title: 개인 프로젝트
+    layout: list
+    content:
+      - layout: left
+        title: cluefin
+        caption: 2025.07 - 현재
+        description: |
+          - **역할**: 증권사, 공시 API 클라이언트와 공시 파서(XBRL, 원문) 설계와 개발, AI agent용 JSON CLI와 TUI 대시보드 개발, 패키지 배포와 CI 운영
+          - **환경**: `Python` `TypeScript` `Pydantic` `DuckDB` `LightGBM` `Claude Code` `GitHub Actions`
+          - **소개**: 증권사(KIS, 키움, NH), DART, SEC, 한국은행 API를 한 클라이언트로 묶어 PyPI와 npm에 배포하고, 그 위에서 AI agent 5종이 종목 데이터를 모아 기준가, 손절가, 무효화 조건을 담은 판단을 기록해 나중에 실제 가격과 대조하는 한국 주식 리서치 툴킷입니다.
+          - **링크**: [github.com/kgcrom/cluefin](https://github.com/kgcrom/cluefin) (공개 저장소, 별 132개, 포크 30개)
+
+      - layout: left
+        title: finrail
+        caption: 2026.09 - 현재
+        description: |
+          - **역할**: 기획과 화면 설계, 프론트엔드와 정적 데이터 생성기 개발, 공시 값 검증과 보정
+          - **환경**: `TypeScript` `Astro` `React` `Canvas` `Tailwind CSS` `Vitest` `Playwright`
+          - **소개**: DART 공시의 손익계산서, 재무상태표, 현금흐름표를 하나의 흐름도로 이어 보여 주는 재무제표 읽기 도구입니다. 상장사 354곳의 보고서 3,516건을 회계 등식으로 자동 점검하며, 공개를 준비하고 있습니다.
 
   - title: 기술 스택
     layout: text
@@ -146,29 +348,32 @@ content:
   - title: 학력
     layout: list
     content:
-      - layout: top-middle
+      - layout: left
         title: 서강대학교
-        sub_title: 정보처리학과 데이터마이닝 전공 (석사, 야간)
         caption: 2011년 3월 - 2013년 8월
+        description: |
+          정보처리학과 데이터마이닝 전공(석사, 야간)
 
-      - layout: top-middle
+      - layout: left
         title: 상명대학교
-        sub_title: 디지털미디어학부 디지털미디어 전공 (학사)
         caption: 2003년 3월 - 2009년 2월
+        description: |
+          디지털미디어학부 디지털미디어 전공(학사)
 
   - title: 자격
     layout: list
     content:
-      - layout: top-middle
+      - layout: left
         title: 기업회계 2급
-        sub_title: 한국세무사회
         caption: 2024년 10월
+        description: |
+          한국세무사회
 
   - title: 참고
     layout: text
     content: |
-      - 📧 Email: kgcrom@hotmail.com
-      - 🐦 Twitter: @kgcrom
+      - Email: kgcrom@hotmail.com
+      - Twitter: @kgcrom
 
 # Exclude
 exclude:
