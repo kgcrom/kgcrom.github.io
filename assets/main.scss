@@ -110,3 +110,83 @@ h3[id] {
     font-size: 12px;
   }
 }
+
+// 인쇄(PDF 저장): 화면과 같은 2단 배치와 색을 유지하고 여백을 줄인다
+@page {
+  size: A4;
+  margin: 9mm 3mm;
+}
+
+@media print {
+  // 화면 폭(1170px)에 맞춘 글자 크기를 A4 폭에 맞게 줄인다
+  html {
+    font-size: 7.5px;
+  }
+
+  // 인쇄 창의 '배경 그래픽'을 켜지 않아도 배경색이 나오게 한다
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .container {
+    width: auto;
+    max-width: none;
+  }
+
+  .header-container {
+    margin-top: 0;
+  }
+
+  // 테마는 인쇄에서 두 칸을 모두 100%로 만들어 반반으로 갈린다. 화면과 같은 25:75로 되돌린다
+  .layout-left .details.col-print-12 {
+    width: 25%;
+  }
+
+  .layout-left .content.col-print-12 {
+    width: 75%;
+  }
+
+  // 좁아진 왼쪽 칸에서 제목이 두 줄로 넘어가지 않게 줄인다
+  .layout .details h4 {
+    font-size: 2rem;
+  }
+
+  // 항목이 쪽 경계에서 잘리지 않고, 제목만 쪽 끝에 남지 않게 한다
+  .layout {
+    break-inside: avoid;
+  }
+
+  h3,
+  .layout-top-middle {
+    break-after: avoid;
+  }
+
+  // clearfix의 빈 상자가 제목과 본문 사이에 쪽 나눔 자리를 만든다
+  .row::before {
+    content: none;
+  }
+
+  h3 {
+    margin-bottom: 16px;
+  }
+
+  .project-company {
+    margin: 12px 0 0;
+    padding: 6px 12px;
+  }
+
+  // bootstrap 인쇄 규칙(모든 글자 검정, 배경 투명 !important)이 지운 색을 되살린다
+  .project-company {
+    background: #f7f7f7 !important;
+  }
+
+  .content code {
+    color: #c7254e !important;
+    background-color: #f9f2f4 !important;
+  }
+
+  .content a[href] {
+    color: #477dca !important;
+  }
+}
